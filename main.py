@@ -12,10 +12,7 @@ def main():
     def about():
         return {"message": "This is a sample project to demonstrate the use of open-ai-sdk."}
     
-    @app.get("/contact")
-    def contact():
-        return {"message": "You can contact us at our site"}
-
+    
     
     print("Hello from open-ai-sdk!")
 
